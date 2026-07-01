@@ -48,7 +48,7 @@ where length > (select avg(length) from film);
 ```
 
 Получен результат:
-<img src = "img/12-042.png" width = 100%>
+<img src = "img/12-042.png" width = 40%>
 
 ### Задание 3
 
@@ -68,7 +68,7 @@ limit 1;
 ```
 
 Получен результат:
-<img src = "img/12-043.png" width = 100%>
+<img src = "img/12-043.png" width = 80%>
 
 
 ## Дополнительные задания (со звёздочкой*)
@@ -119,4 +119,4 @@ where r.rental_id is null;
 ```
 
 Получен результат:
-<img src = "img/12-045.png" width = 100%>
+<img src = "img/12-045.png" width = 80%>
